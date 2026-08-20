@@ -1,0 +1,8 @@
+scene.setBackgroundImage(assets.image`Forest`)
+let Hero = sprites.create(assets.image`Nira`, SpriteKind.Player)
+let myEnemy = sprites.create(assets.image`Enemy_Gal`, SpriteKind.Enemy)
+Hero.setPosition(26, 108)
+myEnemy.setPosition(160, -15)
+scene.cameraFollowSprite(Hero)
+controller.moveSprite(Hero)
+myEnemy.follow(Hero)
